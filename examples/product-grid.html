@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>One — Product Grid</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../design-system.css">
+  <style>
+    .products-section {
+      padding: var(--section-spacing-mobile) var(--container-padding-mobile);
+    }
+    
+    .products-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: var(--space-2xl);
+      margin-top: var(--space-2xl);
+    }
+    
+    @media (min-width: 768px) {
+      .products-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: var(--space-xl);
+      }
+    }
+    
+    @media (min-width: 1024px) {
+      .products-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: var(--space-2xl);
+      }
+    }
+    
+    .product-badge {
+      display: inline-block;
+      font-size: var(--font-size-caption);
+      letter-spacing: var(--letter-spacing-uppercase);
+      color: var(--color-gray-medium);
+      margin-bottom: var(--space-sm);
+    }
+    
+    .product-image-placeholder {
+      width: 100%;
+      aspect-ratio: 3/4;
+      background-color: var(--color-gray-light);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--color-gray-medium);
+      font-size: var(--font-size-body-small);
+    }
+  </style>
+</head>
+<body>
+  <section class="products-section section">
+    <div class="container">
+      <h2 class="h2 text-center slide-up">Our Collection</h2>
+      
+      <div class="products-grid">
+        <!-- Product Card 1 -->
+        <div class="product-card slide-up">
+          <div class="product-image-placeholder">Product Image</div>
+          <div class="product-card-content">
+            <span class="product-badge">CRUELTY-FREE</span>
+            <h3 class="product-card-title h3">Essential Serum</h3>
+            <p class="body-small" style="margin-top: var(--space-xs);">
+              Minimal ingredients. Maximum results.
+            </p>
+            <p class="product-card-price body-small">$48</p>
+          </div>
+        </div>
+        
+        <!-- Product Card 2 -->
+        <div class="product-card slide-up">
+          <div class="product-image-placeholder">Product Image</div>
+          <div class="product-card-content">
+            <span class="product-badge">VEGAN</span>
+            <h3 class="product-card-title h3">Daily Moisturizer</h3>
+            <p class="body-small" style="margin-top: var(--space-xs);">
+              Clean beauty for everyday.
+            </p>
+            <p class="product-card-price body-small">$42</p>
+          </div>
+        </div>
+        
+        <!-- Product Card 3 -->
+        <div class="product-card slide-up">
+          <div class="product-image-placeholder">Product Image</div>
+          <div class="product-card-content">
+            <span class="product-badge">SCIENCE-BACKED</span>
+            <h3 class="product-card-title h3">Cleansing Oil</h3>
+            <p class="body-small" style="margin-top: var(--space-xs);">
+              Gentle yet effective.
+            </p>
+            <p class="product-card-price body-small">$38</p>
+          </div>
+        </div>
+        
+        <!-- Product Card 4 -->
+        <div class="product-card slide-up">
+          <div class="product-image-placeholder">Product Image</div>
+          <div class="product-card-content">
+            <span class="product-badge">CRUELTY-FREE</span>
+            <h3 class="product-card-title h3">Night Cream</h3>
+            <p class="body-small" style="margin-top: var(--space-xs);">
+              Restore and renew overnight.
+            </p>
+            <p class="product-card-price body-small">$52</p>
+          </div>
+        </div>
+        
+        <!-- Product Card 5 -->
+        <div class="product-card slide-up">
+          <div class="product-image-placeholder">Product Image</div>
+          <div class="product-card-content">
+            <span class="product-badge">VEGAN</span>
+            <h3 class="product-card-title h3">Eye Treatment</h3>
+            <p class="body-small" style="margin-top: var(--space-xs);">
+              Targeted care for delicate skin.
+            </p>
+            <p class="product-card-price body-small">$45</p>
+          </div>
+        </div>
+        
+        <!-- Product Card 6 -->
+        <div class="product-card slide-up">
+          <div class="product-image-placeholder">Product Image</div>
+          <div class="product-card-content">
+            <span class="product-badge">SCIENCE-BACKED</span>
+            <h3 class="product-card-title h3">Toner</h3>
+            <p class="body-small" style="margin-top: var(--space-xs);">
+              Balance and prepare your skin.
+            </p>
+            <p class="product-card-price body-small">$35</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</body>
+</html>
+

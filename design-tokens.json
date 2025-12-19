@@ -1,0 +1,178 @@
+{
+  "brand": {
+    "name": "One",
+    "tagline": "One formula. One purpose. One you.",
+    "values": [
+      "Minimal ingredients",
+      "Clean beauty",
+      "Cruelty-free",
+      "Science-backed formulations"
+    ]
+  },
+  "colors": {
+    "primary": {
+      "black": {
+        "value": "#0A0A0A",
+        "rgb": "10, 10, 10",
+        "usage": "Primary text, headers, navigation, primary CTAs"
+      },
+      "offWhite": {
+        "value": "#FAFAF8",
+        "rgb": "250, 250, 248",
+        "usage": "Background, card backgrounds, subtle separation"
+      },
+      "accent": {
+        "value": "#C4A484",
+        "rgb": "196, 164, 132",
+        "usage": "CTAs, highlights, hover states, product accents",
+        "name": "Muted nude/terracotta"
+      }
+    },
+    "neutral": {
+      "grayDark": {
+        "value": "#2A2A2A",
+        "rgb": "42, 42, 42",
+        "usage": "Secondary text, borders, subtle UI elements"
+      },
+      "grayMedium": {
+        "value": "#6B6B6B",
+        "rgb": "107, 107, 107",
+        "usage": "Tertiary text, disabled states, placeholders"
+      },
+      "grayLight": {
+        "value": "#E5E5E5",
+        "rgb": "229, 229, 229",
+        "usage": "Dividers, input borders, subtle backgrounds"
+      }
+    },
+    "semantic": {
+      "success": {
+        "value": "#2A2A2A",
+        "usage": "Success messages, badges"
+      },
+      "error": {
+        "value": "#C4A484",
+        "usage": "Error states, warnings"
+      }
+    }
+  },
+  "typography": {
+    "fontFamilies": {
+      "primary": {
+        "value": "'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif",
+        "usage": "Headings, navigation, CTAs"
+      },
+      "secondary": {
+        "value": "'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif",
+        "usage": "Body text, descriptions, captions"
+      }
+    },
+    "fontWeights": {
+      "light": 300,
+      "regular": 400,
+      "semibold": 600,
+      "bold": 700
+    },
+    "fontSizes": {
+      "h1": {
+        "value": "clamp(3rem, 8vw, 6rem)",
+        "min": "48px",
+        "max": "96px",
+        "usage": "Hero sections, main page headlines"
+      },
+      "h2": {
+        "value": "clamp(2rem, 5vw, 3.5rem)",
+        "min": "32px",
+        "max": "56px",
+        "usage": "Section titles, product category headers"
+      },
+      "h3": {
+        "value": "clamp(1.5rem, 3vw, 2rem)",
+        "min": "24px",
+        "max": "32px",
+        "usage": "Product names, card titles"
+      },
+      "body": {
+        "value": "clamp(1rem, 1.5vw, 1.125rem)",
+        "min": "16px",
+        "max": "18px",
+        "usage": "Paragraphs, descriptions, product details"
+      },
+      "bodySmall": {
+        "value": "clamp(0.875rem, 1.2vw, 1rem)",
+        "min": "14px",
+        "max": "16px",
+        "usage": "Secondary information, metadata"
+      },
+      "caption": {
+        "value": "clamp(0.75rem, 1vw, 0.875rem)",
+        "min": "12px",
+        "max": "14px",
+        "usage": "Labels, badges, fine print"
+      }
+    },
+    "lineHeights": {
+      "tight": 1.1,
+      "normal": 1.2,
+      "relaxed": 1.3,
+      "body": 1.6,
+      "small": 1.5,
+      "caption": 1.4
+    },
+    "letterSpacing": {
+      "tight": "-0.02em",
+      "normal": "-0.01em",
+      "wide": "0.01em",
+      "wider": "0.02em",
+      "widest": "0.05em",
+      "uppercase": "0.1em"
+    }
+  },
+  "spacing": {
+    "xs": "4px",
+    "sm": "8px",
+    "md": "16px",
+    "lg": "24px",
+    "xl": "32px",
+    "2xl": "48px",
+    "3xl": "64px",
+    "4xl": "96px",
+    "5xl": "128px"
+  },
+  "layout": {
+    "containerMaxWidth": "1280px",
+    "containerPaddingMobile": "24px",
+    "containerPaddingDesktop": "48px",
+    "gridGutter": "24px",
+    "sectionSpacingMobile": "64px",
+    "sectionSpacingDesktop": "128px"
+  },
+  "borderRadius": {
+    "none": "0px",
+    "sm": "2px",
+    "md": "4px"
+  },
+  "shadows": {
+    "none": "none",
+    "minimal": "0 1px 3px rgba(0, 0, 0, 0.05)"
+  },
+  "transitions": {
+    "fast": "200ms ease",
+    "normal": "400ms ease",
+    "easeOut": "200ms ease-out"
+  },
+  "breakpoints": {
+    "mobile": "0px",
+    "tablet": "768px",
+    "desktop": "1024px",
+    "largeDesktop": "1440px"
+  },
+  "zIndex": {
+    "base": 1,
+    "dropdown": 100,
+    "sticky": 200,
+    "modal": 300,
+    "tooltip": 400
+  }
+}
+

@@ -1,0 +1,504 @@
+/**
+ * One — Design System (SCSS)
+ * Ultra-modern cosmetic brand design system
+ * SCSS version with mixins and functions
+ */
+
+// ============================================
+// COLOR SYSTEM
+// ============================================
+
+$color-primary-black: #0A0A0A;
+$color-off-white: #FAFAF8;
+$color-accent: #C4A484; // Muted nude/terracotta
+
+$color-gray-dark: #2A2A2A;
+$color-gray-medium: #6B6B6B;
+$color-gray-light: #E5E5E5;
+
+$color-success: #2A2A2A;
+$color-error: #C4A484;
+
+// ============================================
+// TYPOGRAPHY
+// ============================================
+
+$font-primary: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+$font-secondary: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+$font-weight-light: 300;
+$font-weight-regular: 400;
+$font-weight-semibold: 600;
+$font-weight-bold: 700;
+
+// Type Scale
+$font-size-h1: clamp(3rem, 8vw, 6rem);
+$font-size-h2: clamp(2rem, 5vw, 3.5rem);
+$font-size-h3: clamp(1.5rem, 3vw, 2rem);
+$font-size-body: clamp(1rem, 1.5vw, 1.125rem);
+$font-size-body-small: clamp(0.875rem, 1.2vw, 1rem);
+$font-size-caption: clamp(0.75rem, 1vw, 0.875rem);
+
+// Line Heights
+$line-height-tight: 1.1;
+$line-height-normal: 1.2;
+$line-height-relaxed: 1.3;
+$line-height-body: 1.6;
+$line-height-small: 1.5;
+$line-height-caption: 1.4;
+
+// Letter Spacing
+$letter-spacing-tight: -0.02em;
+$letter-spacing-normal: -0.01em;
+$letter-spacing-wide: 0.01em;
+$letter-spacing-wider: 0.02em;
+$letter-spacing-widest: 0.05em;
+$letter-spacing-uppercase: 0.1em;
+
+// ============================================
+// SPACING SYSTEM (8px increments)
+// ============================================
+
+$space-xs: 4px;
+$space-sm: 8px;
+$space-md: 16px;
+$space-lg: 24px;
+$space-xl: 32px;
+$space-2xl: 48px;
+$space-3xl: 64px;
+$space-4xl: 96px;
+$space-5xl: 128px;
+
+// ============================================
+// LAYOUT
+// ============================================
+
+$container-max-width: 1280px;
+$container-padding-mobile: 24px;
+$container-padding-desktop: 48px;
+$grid-gutter: 24px;
+$section-spacing-mobile: 64px;
+$section-spacing-desktop: 128px;
+
+// ============================================
+// BORDER RADIUS
+// ============================================
+
+$radius-none: 0px;
+$radius-sm: 2px;
+$radius-md: 4px;
+
+// ============================================
+// SHADOWS
+// ============================================
+
+$shadow-none: none;
+$shadow-minimal: 0 1px 3px rgba(0, 0, 0, 0.05);
+
+// ============================================
+// TRANSITIONS
+// ============================================
+
+$transition-fast: 200ms ease;
+$transition-normal: 400ms ease;
+$transition-ease-out: 200ms ease-out;
+
+// ============================================
+// BREAKPOINTS
+// ============================================
+
+$breakpoint-mobile: 0px;
+$breakpoint-tablet: 768px;
+$breakpoint-desktop: 1024px;
+$breakpoint-large-desktop: 1440px;
+
+// ============================================
+// MIXINS
+// ============================================
+
+@mixin respond-to($breakpoint) {
+  @if $breakpoint == tablet {
+    @media (min-width: $breakpoint-tablet) {
+      @content;
+    }
+  } @else if $breakpoint == desktop {
+    @media (min-width: $breakpoint-desktop) {
+      @content;
+    }
+  } @else if $breakpoint == large-desktop {
+    @media (min-width: $breakpoint-large-desktop) {
+      @content;
+    }
+  }
+}
+
+@mixin button-base {
+  display: inline-block;
+  padding: $space-md $space-xl;
+  font-family: $font-primary;
+  font-size: $font-size-body;
+  font-weight: $font-weight-semibold;
+  letter-spacing: $letter-spacing-wider;
+  text-transform: uppercase;
+  text-decoration: none;
+  border: none;
+  border-radius: $radius-sm;
+  cursor: pointer;
+  transition: $transition-fast;
+  text-align: center;
+}
+
+@mixin fade-in($duration: $transition-normal) {
+  animation: fadeIn $duration ease-out;
+}
+
+@mixin slide-up($duration: $transition-normal) {
+  animation: slideUp $duration ease-out;
+}
+
+// ============================================
+// CSS CUSTOM PROPERTIES
+// ============================================
+
+:root {
+  // Colors
+  --color-primary-black: #{$color-primary-black};
+  --color-off-white: #{$color-off-white};
+  --color-accent: #{$color-accent};
+  --color-gray-dark: #{$color-gray-dark};
+  --color-gray-medium: #{$color-gray-medium};
+  --color-gray-light: #{$color-gray-light};
+  --color-success: #{$color-success};
+  --color-error: #{$color-error};
+  
+  // Typography
+  --font-primary: #{$font-primary};
+  --font-secondary: #{$font-secondary};
+  --font-size-h1: #{$font-size-h1};
+  --font-size-h2: #{$font-size-h2};
+  --font-size-h3: #{$font-size-h3};
+  --font-size-body: #{$font-size-body};
+  --font-size-body-small: #{$font-size-body-small};
+  --font-size-caption: #{$font-size-caption};
+  
+  // Spacing
+  --space-xs: #{$space-xs};
+  --space-sm: #{$space-sm};
+  --space-md: #{$space-md};
+  --space-lg: #{$space-lg};
+  --space-xl: #{$space-xl};
+  --space-2xl: #{$space-2xl};
+  --space-3xl: #{$space-3xl};
+  --space-4xl: #{$space-4xl};
+  --space-5xl: #{$space-5xl};
+  
+  // Layout
+  --container-max-width: #{$container-max-width};
+  --container-padding-mobile: #{$container-padding-mobile};
+  --container-padding-desktop: #{$container-padding-desktop};
+  
+  // Transitions
+  --transition-fast: #{$transition-fast};
+  --transition-normal: #{$transition-normal};
+}
+
+// ============================================
+// BASE STYLES
+// ============================================
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: $font-secondary;
+  font-weight: $font-weight-regular;
+  font-size: $font-size-body;
+  line-height: $line-height-body;
+  color: $color-primary-black;
+  background-color: $color-off-white;
+  letter-spacing: 0;
+}
+
+// ============================================
+// TYPOGRAPHY
+// ============================================
+
+h1, .h1 {
+  font-family: $font-primary;
+  font-size: $font-size-h1;
+  line-height: $line-height-tight;
+  letter-spacing: $letter-spacing-tight;
+  font-weight: $font-weight-bold;
+  color: $color-primary-black;
+}
+
+h2, .h2 {
+  font-family: $font-primary;
+  font-size: $font-size-h2;
+  line-height: $line-height-normal;
+  letter-spacing: $letter-spacing-normal;
+  font-weight: $font-weight-bold;
+  color: $color-primary-black;
+}
+
+h3, .h3 {
+  font-family: $font-primary;
+  font-size: $font-size-h3;
+  line-height: $line-height-relaxed;
+  letter-spacing: 0;
+  font-weight: $font-weight-semibold;
+  color: $color-primary-black;
+}
+
+p, .body {
+  font-family: $font-secondary;
+  font-size: $font-size-body;
+  line-height: $line-height-body;
+  letter-spacing: 0;
+  font-weight: $font-weight-regular;
+  color: $color-primary-black;
+}
+
+.body-small {
+  font-size: $font-size-body-small;
+  line-height: $line-height-small;
+  letter-spacing: $letter-spacing-wide;
+  font-weight: $font-weight-regular;
+}
+
+.caption {
+  font-size: $font-size-caption;
+  line-height: $line-height-caption;
+  letter-spacing: $letter-spacing-wider;
+  font-weight: $font-weight-regular;
+  text-transform: uppercase;
+}
+
+// ============================================
+// BUTTONS
+// ============================================
+
+.btn {
+  @include button-base;
+  
+  &-primary {
+    background-color: $color-primary-black;
+    color: $color-off-white;
+    
+    &:hover {
+      opacity: 0.9;
+    }
+  }
+  
+  &-secondary {
+    background-color: transparent;
+    color: $color-primary-black;
+    border: 1px solid $color-primary-black;
+    
+    &:hover {
+      background-color: $color-primary-black;
+      color: $color-off-white;
+    }
+  }
+  
+  &-accent {
+    background-color: $color-accent;
+    color: $color-off-white;
+    
+    &:hover {
+      opacity: 0.9;
+    }
+  }
+  
+  &:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+}
+
+// ============================================
+// FORM INPUTS
+// ============================================
+
+.input {
+  width: 100%;
+  padding: $space-md 0;
+  font-family: $font-secondary;
+  font-size: $font-size-body;
+  font-weight: $font-weight-regular;
+  color: $color-primary-black;
+  background-color: transparent;
+  border: none;
+  border-bottom: 1px solid $color-gray-light;
+  border-radius: $radius-none;
+  outline: none;
+  transition: $transition-fast;
+  
+  &:focus {
+    border-bottom-color: $color-primary-black;
+  }
+  
+  &::placeholder {
+    color: $color-gray-medium;
+  }
+  
+  &-bordered {
+    padding: $space-md;
+    border: 1px solid $color-gray-light;
+    border-radius: $radius-none;
+    
+    &:focus {
+      border-color: $color-primary-black;
+    }
+  }
+}
+
+// ============================================
+// PRODUCT CARDS
+// ============================================
+
+.product-card {
+  display: flex;
+  flex-direction: column;
+  background-color: $color-off-white;
+  border-radius: $radius-none;
+  overflow: hidden;
+  transition: $transition-fast;
+  
+  &:hover {
+    transform: scale(1.02);
+  }
+  
+  &-image {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    background-color: $color-off-white;
+  }
+  
+  &-content {
+    padding: $space-lg;
+  }
+  
+  &-title {
+    margin-bottom: $space-sm;
+  }
+  
+  &-price {
+    color: $color-gray-dark;
+    margin-top: $space-xs;
+  }
+}
+
+// ============================================
+// NAVIGATION
+// ============================================
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: $space-xl;
+  font-family: $font-primary;
+  font-size: $font-size-body-small;
+  font-weight: $font-weight-semibold;
+  letter-spacing: $letter-spacing-widest;
+  text-transform: uppercase;
+  
+  &-link {
+    color: $color-primary-black;
+    text-decoration: none;
+    transition: $transition-fast;
+    
+    &:hover {
+      opacity: 0.7;
+      text-decoration: underline;
+    }
+  }
+}
+
+// ============================================
+// CONTAINER & LAYOUT
+// ============================================
+
+.container {
+  width: 100%;
+  max-width: $container-max-width;
+  margin: 0 auto;
+  padding: 0 $container-padding-mobile;
+  
+  @include respond-to(desktop) {
+    padding: 0 $container-padding-desktop;
+  }
+}
+
+.section {
+  padding: $section-spacing-mobile 0;
+  
+  @include respond-to(desktop) {
+    padding: $section-spacing-desktop 0;
+  }
+}
+
+// ============================================
+// ANIMATIONS
+// ============================================
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in {
+  @include fade-in;
+}
+
+.slide-up {
+  @include slide-up;
+}
+
+// ============================================
+// UTILITY CLASSES
+// ============================================
+
+.text-center { text-align: center; }
+.text-left { text-align: left; }
+.text-right { text-align: right; }
+
+.mb-xs { margin-bottom: $space-xs; }
+.mb-sm { margin-bottom: $space-sm; }
+.mb-md { margin-bottom: $space-md; }
+.mb-lg { margin-bottom: $space-lg; }
+.mb-xl { margin-bottom: $space-xl; }
+.mb-2xl { margin-bottom: $space-2xl; }
+
+.mt-xs { margin-top: $space-xs; }
+.mt-sm { margin-top: $space-sm; }
+.mt-md { margin-top: $space-md; }
+.mt-lg { margin-top: $space-lg; }
+.mt-xl { margin-top: $space-xl; }
+.mt-2xl { margin-top: $space-2xl; }
+

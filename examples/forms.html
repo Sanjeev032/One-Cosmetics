@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>One — Forms</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../design-system.css">
+  <style>
+    .forms-section {
+      padding: var(--section-spacing-mobile) var(--container-padding-mobile);
+    }
+    
+    .form-group {
+      margin-bottom: var(--space-xl);
+    }
+    
+    .form-label {
+      display: block;
+      font-size: var(--font-size-body-small);
+      font-weight: var(--font-weight-semibold);
+      letter-spacing: var(--letter-spacing-wider);
+      text-transform: uppercase;
+      margin-bottom: var(--space-sm);
+      color: var(--color-primary-black);
+    }
+    
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: var(--space-lg);
+    }
+    
+    @media (min-width: 768px) {
+      .form-row {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+    
+    .form-actions {
+      margin-top: var(--space-2xl);
+      display: flex;
+      gap: var(--space-md);
+    }
+  </style>
+</head>
+<body>
+  <section class="forms-section section">
+    <div class="container" style="max-width: 600px;">
+      <h2 class="h2 slide-up">Contact Us</h2>
+      <p class="body" style="margin-top: var(--space-lg);">
+        Get in touch with our team.
+      </p>
+      
+      <form style="margin-top: var(--space-2xl);">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="firstName" class="form-label">First Name</label>
+            <input type="text" id="firstName" name="firstName" class="input" placeholder="Enter your first name">
+          </div>
+          
+          <div class="form-group">
+            <label for="lastName" class="form-label">Last Name</label>
+            <input type="text" id="lastName" name="lastName" class="input" placeholder="Enter your last name">
+          </div>
+        </div>
+        
+        <div class="form-group">
+          <label for="email" class="form-label">Email</label>
+          <input type="email" id="email" name="email" class="input" placeholder="your.email@example.com">
+        </div>
+        
+        <div class="form-group">
+          <label for="message" class="form-label">Message</label>
+          <textarea id="message" name="message" class="input" rows="6" placeholder="Tell us what's on your mind..." style="resize: vertical; min-height: 120px;"></textarea>
+        </div>
+        
+        <div class="form-group">
+          <label for="borderedInput" class="form-label">Bordered Input Example</label>
+          <input type="text" id="borderedInput" name="borderedInput" class="input input-bordered" placeholder="This input has a border">
+        </div>
+        
+        <div class="form-actions">
+          <button type="submit" class="btn btn-primary">Send Message</button>
+          <button type="reset" class="btn btn-secondary">Reset</button>
+        </div>
+      </form>
+    </div>
+  </section>
+</body>
+</html>
+

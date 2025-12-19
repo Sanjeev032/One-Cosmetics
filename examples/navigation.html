@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>One — Navigation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../design-system.css">
+  <style>
+    .header {
+      padding: var(--space-lg) var(--container-padding-mobile);
+      border-bottom: 1px solid var(--color-gray-light);
+      position: sticky;
+      top: 0;
+      background-color: var(--color-off-white);
+      z-index: 200;
+    }
+    
+    .header-content {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    
+    .logo {
+      font-family: var(--font-primary);
+      font-size: var(--font-size-h3);
+      font-weight: var(--font-weight-bold);
+      letter-spacing: var(--letter-spacing-tight);
+      color: var(--color-primary-black);
+      text-decoration: none;
+    }
+    
+    .nav-mobile-toggle {
+      display: block;
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: var(--space-sm);
+    }
+    
+    @media (min-width: 1024px) {
+      .nav-mobile-toggle {
+        display: none;
+      }
+    }
+    
+    .nav-desktop {
+      display: none;
+    }
+    
+    @media (min-width: 1024px) {
+      .nav-desktop {
+        display: flex;
+      }
+    }
+    
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: var(--space-lg);
+    }
+    
+    .icon-button {
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: var(--space-sm);
+      color: var(--color-primary-black);
+      font-size: var(--font-size-body);
+    }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <div class="header-content">
+        <a href="#" class="logo">ONE</a>
+        
+        <nav class="nav nav-desktop">
+          <a href="#" class="nav-link">Shop</a>
+          <a href="#" class="nav-link">About</a>
+          <a href="#" class="nav-link">Ingredients</a>
+          <a href="#" class="nav-link">Journal</a>
+        </nav>
+        
+        <div class="header-actions">
+          <button class="icon-button" aria-label="Search">🔍</button>
+          <button class="icon-button" aria-label="Cart">🛒</button>
+          <button class="nav-mobile-toggle" aria-label="Menu">☰</button>
+        </div>
+      </div>
+    </div>
+  </header>
+  
+  <main style="padding: var(--space-5xl) var(--container-padding-mobile); min-height: 80vh;">
+    <div class="container">
+      <h1 class="h1">Navigation Example</h1>
+      <p class="body" style="margin-top: var(--space-lg);">
+        This demonstrates the minimal navigation design for the One brand.
+      </p>
+    </div>
+  </main>
+</body>
+</html>
+

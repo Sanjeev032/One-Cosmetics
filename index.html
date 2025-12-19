@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="One - Minimal beauty. Maximum impact. Clean, cruelty-free, science-backed skincare. Minimal ingredients. Maximum results.">
+  <meta name="keywords" content="cosmetic, skincare, clean beauty, cruelty-free, minimal ingredients, science-backed, One">
+  <meta name="author" content="One">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://one-cosmetics.com/">
+  <meta property="og:title" content="One — Minimal Beauty. Maximum Impact.">
+  <meta property="og:description" content="Science-backed formulations with minimal ingredients. Clean, cruelty-free, and designed for the modern you.">
+  <meta property="og:image" content="https://one-cosmetics.com/og-image.jpg">
+  
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image">
+  <meta property="twitter:url" content="https://one-cosmetics.com/">
+  <meta property="twitter:title" content="One — Minimal Beauty. Maximum Impact.">
+  <meta property="twitter:description" content="Science-backed formulations with minimal ingredients. Clean, cruelty-free, and designed for the modern you.">
+  <meta property="twitter:image" content="https://one-cosmetics.com/og-image.jpg">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  
+  <title>One — Minimal Beauty. Maximum Impact.</title>
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Header & Navigation -->
+  <header class="header" id="header">
+    <div class="container">
+      <nav class="nav">
+        <a href="#" class="logo" aria-label="One Home">ONE</a>
+        
+        <ul class="nav-list" id="navList">
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#products" class="nav-link">Products</a></li>
+          <li><a href="#philosophy" class="nav-link">About</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+        
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-background">
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="container">
+      <div class="hero-content fade-in">
+        <p class="hero-tagline">One formula. One purpose. One you.</p>
+        <h1 class="hero-headline">Minimal Beauty.<br>Maximum Impact.</h1>
+        <p class="hero-description">
+          Science-backed formulations with minimal ingredients. Clean, cruelty-free, and designed for the modern you.
+        </p>
+        <a href="#products" class="btn btn-primary">Explore Collection</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Product Listing -->
+  <section class="products-section section" id="products">
+    <div class="container">
+      <div class="section-header slide-up">
+        <h2 class="section-title">Our Collection</h2>
+        <p class="section-subtitle">Essential skincare, reimagined.</p>
+      </div>
+      
+      <!-- Loading State -->
+      <div class="products-loading" id="productsLoading" style="display: none;">
+        <p class="loading-text">Loading products...</p>
+      </div>
+      
+      <!-- Error State -->
+      <div class="products-error" id="productsError" style="display: none;">
+        <p class="error-text">Unable to load products. Please try again later.</p>
+      </div>
+      
+      <!-- Empty State -->
+      <div class="products-empty" id="productsEmpty" style="display: none;">
+        <p class="empty-text">No products available at this time.</p>
+      </div>
+      
+      <div class="products-grid" id="productsGrid">
+        <!-- Products will be dynamically inserted here -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Brand Philosophy -->
+  <section class="philosophy-section section" id="philosophy">
+    <div class="container">
+      <div class="philosophy-content">
+        <div class="philosophy-header slide-up">
+          <h2 class="section-title">Our Philosophy</h2>
+        </div>
+        
+        <div class="philosophy-grid">
+          <div class="philosophy-item slide-up">
+            <div class="philosophy-divider"></div>
+            <h3 class="philosophy-title">Minimal Ingredients</h3>
+            <p class="philosophy-text">
+              We believe in the power of simplicity. Each formula contains only what's necessary, 
+              eliminating unnecessary additives and focusing on proven, effective ingredients.
+            </p>
+          </div>
+
+          <div class="philosophy-item slide-up">
+            <div class="philosophy-divider"></div>
+            <h3 class="philosophy-title">Science-Backed</h3>
+            <p class="philosophy-text">
+              Our formulations are developed with dermatologists and backed by scientific research. 
+              Every product is tested for efficacy and safety.
+            </p>
+          </div>
+
+          <div class="philosophy-item slide-up">
+            <div class="philosophy-divider"></div>
+            <h3 class="philosophy-title">Cruelty-Free</h3>
+            <p class="philosophy-text">
+              We are committed to ethical beauty. All our products are cruelty-free and never tested on animals. 
+              We care for your skin and the world around us.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials & Trust -->
+  <section class="testimonials-section section">
+    <div class="container">
+      <div class="section-header slide-up">
+        <h2 class="section-title">Trusted by Thousands</h2>
+      </div>
+      
+      <div class="testimonials-grid">
+        <div class="testimonial-card slide-up">
+          <div class="testimonial-rating">
+            <span class="star">★</span>
+            <span class="star">★</span>
+            <span class="star">★</span>
+            <span class="star">★</span>
+            <span class="star">★</span>
+          </div>
+          <blockquote class="testimonial-text">
+            "One has transformed my skincare routine. The minimal approach means I know exactly what I'm putting on my skin, and the results speak for themselves."
+          </blockquote>
+          <p class="testimonial-author">— Sarah M.</p>
+        </div>
+
+        <div class="testimonial-card slide-up">
+          <div class="testimonial-rating">
+            <span class="star">★</span>
+            <span class="star">★</span>
+            <span class="star">★</span>
+            <span class="star">★</span>
+            <span class="star">★</span>
+          </div>
+          <blockquote class="testimonial-text">
+            "Finally, a brand that values transparency. The Essential Serum is a game-changer, and I love that it's cruelty-free."
+          </blockquote>
+          <p class="testimonial-author">— James K.</p>
+        </div>
+
+        <div class="testimonial-card slide-up">
+          <div class="testimonial-rating">
+            <span class="star">★</span>
+            <span class="star">★</span>
+            <span class="star">★</span>
+            <span class="star">★</span>
+            <span class="star">★</span>
+          </div>
+          <blockquote class="testimonial-text">
+            "The Daily Moisturizer is perfect for my sensitive skin. Clean ingredients, no irritation, just results."
+          </blockquote>
+          <p class="testimonial-author">— Emma L.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter & Footer -->
+  <footer class="footer section" id="contact">
+    <div class="container">
+      <!-- Newsletter -->
+      <div class="newsletter slide-up">
+        <h2 class="newsletter-title">Stay Connected</h2>
+        <p class="newsletter-description">Join our community and be the first to know about new products and exclusive offers.</p>
+        <form class="newsletter-form" id="newsletterForm">
+          <div class="form-group">
+            <input 
+              type="email" 
+              id="email" 
+              name="email" 
+              class="newsletter-input" 
+              placeholder="Enter your email"
+              required
+              aria-label="Email address"
+            >
+            <button type="submit" class="btn btn-primary">Subscribe</button>
+          </div>
+        </form>
+      </div>
+
+      <!-- Footer Content -->
+      <div class="footer-content">
+        <div class="footer-brand">
+          <h3 class="footer-logo">ONE</h3>
+          <p class="footer-tagline">One formula. One purpose. One you.</p>
+        </div>
+
+        <div class="footer-links">
+          <div class="footer-column">
+            <h4 class="footer-heading">Shop</h4>
+            <ul class="footer-list">
+              <li><a href="#products" class="footer-link">All Products</a></li>
+              <li><a href="#" class="footer-link">Skincare</a></li>
+              <li><a href="#" class="footer-link">Collections</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-column">
+            <h4 class="footer-heading">About</h4>
+            <ul class="footer-list">
+              <li><a href="#philosophy" class="footer-link">Our Story</a></li>
+              <li><a href="#" class="footer-link">Ingredients</a></li>
+              <li><a href="#" class="footer-link">Sustainability</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-column">
+            <h4 class="footer-heading">Contact</h4>
+            <ul class="footer-list">
+              <li><a href="mailto:hello@one.com" class="footer-link">hello@one.com</a></li>
+              <li><a href="tel:+1234567890" class="footer-link">+1 (234) 567-890</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-social">
+          <a href="#" class="social-link" aria-label="Instagram">Instagram</a>
+          <a href="#" class="social-link" aria-label="Twitter">Twitter</a>
+          <a href="#" class="social-link" aria-label="Facebook">Facebook</a>
+        </div>
+      </div>
+
+      <!-- Copyright -->
+      <div class="footer-bottom">
+        <p class="copyright">&copy; 2024 One. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Product Detail Modal -->
+  <div class="product-modal" id="productModal" aria-hidden="true">
+    <div class="product-modal-overlay" id="modalOverlay"></div>
+    <div class="product-modal-content">
+      <button class="product-modal-close" id="modalClose" aria-label="Close modal">×</button>
+      <div class="product-modal-body" id="modalBody">
+        <!-- Product details will be inserted here -->
+      </div>
+    </div>
+  </div>
+
+  <!-- JavaScript -->
+  <!-- API Services -->
+  <script src="api/config.js"></script>
+  <script src="api/config.production.js"></script>
+  <script src="api/products.js"></script>
+  <script src="api/reviews.js"></script>
+  <script src="api/newsletter.js"></script>
+  <!-- Main Script -->
+  <script src="script.js" defer></script>
+</body>
+</html>
+

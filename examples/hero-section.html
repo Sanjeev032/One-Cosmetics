@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>One — Hero Section</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../design-system.css">
+  <style>
+    .hero {
+      min-height: 90vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background-color: var(--color-off-white);
+      padding: var(--space-5xl) var(--container-padding-mobile);
+    }
+    
+    .hero-content {
+      text-align: center;
+      max-width: 800px;
+    }
+    
+    .hero-tagline {
+      font-size: var(--font-size-body-small);
+      letter-spacing: var(--letter-spacing-uppercase);
+      text-transform: uppercase;
+      color: var(--color-gray-medium);
+      margin-bottom: var(--space-lg);
+    }
+    
+    .hero-cta {
+      margin-top: var(--space-2xl);
+    }
+  </style>
+</head>
+<body>
+  <section class="hero fade-in">
+    <div class="hero-content">
+      <p class="hero-tagline">One formula. One purpose. One you.</p>
+      <h1 class="h1">Minimal Beauty.<br>Maximum Impact.</h1>
+      <p class="body" style="margin-top: var(--space-lg); max-width: 600px; margin-left: auto; margin-right: auto;">
+        Science-backed formulations with minimal ingredients. Clean, cruelty-free, and designed for the modern you.
+      </p>
+      <div class="hero-cta">
+        <a href="#" class="btn btn-primary">Shop Collection</a>
+      </div>
+    </div>
+  </section>
+</body>
+</html>
+
